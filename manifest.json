@@ -1,0 +1,100 @@
+{
+  "id": "b5def5cb-a085-4dd3-95cc-e968320503df",
+  "createdAt": "2026-03-31T15:38:03.639Z",
+  "runtimeVersion": "exposdk:54.0.0",
+  "launchAsset": {
+    "key": "bundle-1774971483639-1294",
+    "contentType": "application/javascript",
+    "url": "https://ed7b1f35-ba7e-4d70-96e7-3d4c98547273-00-186mfkbi0gxqf.picard.replit.dev/1774971483639-1294/_expo/static/js/android/bundle.js"
+  },
+  "assets": [],
+  "metadata": {},
+  "extra": {
+    "eas": {},
+    "expoClient": {
+      "name": "KDO Cameroun",
+      "slug": "mobile",
+      "version": "1.0.0",
+      "orientation": "portrait",
+      "icon": "./assets/images/icon.png",
+      "scheme": "mobile",
+      "userInterfaceStyle": "light",
+      "newArchEnabled": true,
+      "splash": {
+        "image": "./assets/images/splash-icon.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#1565C0",
+        "imageUrl": "http://127.0.0.1:8081/assets/./assets/images/splash-icon.png"
+      },
+      "ios": {
+        "supportsTablet": false
+      },
+      "android": {
+        "adaptiveIcon": {
+          "foregroundImage": "./assets/images/icon.png",
+          "backgroundColor": "#1565C0",
+          "foregroundImageUrl": "http://127.0.0.1:8081/assets/./assets/images/icon.png"
+        }
+      },
+      "web": {
+        "favicon": "./assets/images/icon.png"
+      },
+      "plugins": [
+        [
+          "expo-router",
+          {
+            "origin": "https://replit.com/"
+          }
+        ],
+        "expo-font",
+        "expo-web-browser"
+      ],
+      "experiments": {
+        "typedRoutes": true,
+        "reactCompiler": true
+      },
+      "_internal": {
+        "isDebug": false,
+        "projectRoot": "/home/runner/workspace/artifacts/mobile",
+        "dynamicConfigPath": {},
+        "staticConfigPath": "/home/runner/workspace/artifacts/mobile/app.json",
+        "packageJsonPath": "/home/runner/workspace/artifacts/mobile/package.json",
+        "pluginHistory": {
+          "expo-font": {
+            "name": "expo-font",
+            "version": "14.0.11"
+          },
+          "expo-web-browser": {
+            "name": "expo-web-browser",
+            "version": "15.0.10"
+          }
+        }
+      },
+      "sdkVersion": "54.0.0",
+      "platforms": [
+        "ios",
+        "android",
+        "web"
+      ],
+      "extra": {
+        "router": {
+          "origin": "https://replit.com/"
+        }
+      },
+      "iconUrl": "http://127.0.0.1:8081/assets/./assets/images/icon.png",
+      "hostUri": "ed7b1f35-ba7e-4d70-96e7-3d4c98547273-00-186mfkbi0gxqf.picard.replit.dev/android"
+    },
+    "expoGo": {
+      "debuggerHost": "ed7b1f35-ba7e-4d70-96e7-3d4c98547273-00-186mfkbi0gxqf.picard.replit.dev/android",
+      "developer": {
+        "tool": "expo-cli",
+        "projectRoot": "/home/runner/workspace/artifacts/mobile"
+      },
+      "packagerOpts": {
+        "dev": false
+      },
+      "mainModuleName": "node_modules/.pnpm/expo-router@6.0.23_@types+react-dom@19.1.11_@types+react@19.1.17__@types+react@19.1.17__abd38177f532ddff11e5834956475527/node_modules/expo-router/entry"
+    },
+    "scopeKey": "@anonymous/mobile-d9d183f0-15a0-42e8-b478-bb7307313aef"
+  }
+}
