@@ -1,0 +1,4 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+  # (ou les noms exacts de vos dossiers de packages)
